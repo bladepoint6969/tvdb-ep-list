@@ -78,8 +78,13 @@ jobs:
             aarch64-*-linux-*) sudo apt-get -y install gcc-aarch64-linux-gnu ;;
           esac
 
+      - name: Install cargo-auditable
+        uses: taiki-e/install-action@v2
+        with:
+          tool: cargo-auditable
+
       - name: Build
-        run: cargo build --release --verbose --locked
+        run: cargo auditable build --release --verbose --locked
 
       - name: Verify file
         shell: bash
