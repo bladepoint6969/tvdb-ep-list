@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file.
 
+## [0.4.41] - 2026-11-30
+
+### ⚙️ Miscellaneous Tasks
+
+- Remove `package.homepage` - redundant
+- Build releases with `cargo auditable`
+
 ## [0.4.40] - 2026-11-23
 
 ### ⚙️ Miscellaneous Tasks
